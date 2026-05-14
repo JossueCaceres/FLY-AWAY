@@ -1,0 +1,10 @@
+target/
+*.jar
+*.class
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+flight_booking_email_*.txt
+
